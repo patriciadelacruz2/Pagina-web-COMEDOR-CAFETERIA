@@ -5,14 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comedor Cafetería Propiedad de Cristo</title>
     
+   
     <meta property="og:title" content="Comedor Cafetería Propiedad de Cristo">
     <meta property="og:description" content="La mejor comida casera, tostadas y jugos naturales en Barrio Concentración.">
     <meta property="og:image" content="images/logo.jpg">
 
+   
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
+   
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -33,18 +36,23 @@
         }
     </script>
 
+   
     <script src="https://unpkg.com/lucide@latest"></script>
 
+   
     <link rel="stylesheet" href="styles.css">
 </head>
 <body class="font-sans antialiased text-slate-900 bg-white">
 
+   
     <nav class="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur-sm shadow-sm">
         <div class="container mx-auto flex h-24 items-center justify-between px-4 md:px-6">
+            <!-- LOGO: Este es el único que debes tener guardado en tu carpeta images como 'logo.jpg' -->
             <a href="#" class="flex items-center gap-3">
                 <img src="images/logo.jpg" alt="Logo Propiedad de Cristo" class="h-20 w-auto object-contain hover:scale-105 transition-transform">
             </a>
 
+            <!-- Menú Escritorio -->
             <div class="hidden md:flex items-center gap-6">
                 <a href="#inicio" class="text-sm font-medium hover:text-primary transition-colors">Inicio</a>
                 <a href="#sobre-nosotros" class="text-sm font-medium hover:text-primary transition-colors">Sobre Nosotros</a>
@@ -63,6 +71,7 @@
             </button>
         </div>
 
+       
         <div id="mobile-menu" class="hidden md:hidden absolute top-24 left-0 w-full bg-white border-b shadow-lg p-4 flex-col gap-4 z-50">
             <a href="#inicio" class="block text-lg font-medium py-2 hover:text-primary border-b border-gray-100">Inicio</a>
             <a href="#sobre-nosotros" class="block text-lg font-medium py-2 hover:text-primary border-b border-gray-100">Sobre Nosotros</a>
@@ -72,6 +81,7 @@
         </div>
     </nav>
 
+   
     <section id="inicio" class="relative w-full py-24 md:py-32 lg:py-48 overflow-hidden flex items-center bg-blue-50">
         <div class="absolute inset-0 z-0 w-full h-full opacity-10" style="background-image: url('images/logo.jpg'); background-size: cover; background-position: center;"></div>
         
@@ -105,6 +115,7 @@
                     </div>
                 </div>
                 
+               
                 <div class="fade-in-right mx-auto w-full max-w-[450px] lg:order-last relative">
                     <div class="aspect-square overflow-hidden rounded-2xl border-4 border-white shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
                         <img src="https://08b1b9dd-c292-4875-93b5-ccf64f3f8dbf-00-2k0tvmx2isns6.spock.replit.dev/images/hero-sign.jpg" alt="Letrero Principal" class="h-full w-full object-cover">
@@ -114,11 +125,12 @@
         </div>
     </section>
 
+   
     <section id="sobre-nosotros" class="w-full py-20 bg-white">
         <div class="container mx-auto px-4 md:px-6">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold tracking-tighter sm:text-5xl font-display text-primary relative inline-block">
-                    Sobre Nosotros
+                   Sobre nosotros
                     <span class="absolute -bottom-2 left-0 w-full h-2 bg-yellow-400 opacity-50 rounded-full"></span>
                 </h2>
                 <p class="mt-6 text-slate-600 md:text-lg max-w-2xl mx-auto">
@@ -151,6 +163,7 @@
         </div>
     </section>
 
+   
     <section id="menu" class="w-full py-20 bg-slate-50">
         <div class="container mx-auto px-4 md:px-6 max-w-6xl">
             <div class="text-center mb-12">
@@ -165,6 +178,7 @@
                 <button onclick="showTab('comida')" id="btn-comida" class="tab-btn px-8 py-3 rounded-full text-lg font-bold bg-white text-slate-600 shadow-sm transition-all">Comida</button>
             </div>
 
+         
             <div id="tab-desayunos" class="grid grid-cols-1 md:grid-cols-2 gap-8 menu-grid">
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
                     <div class="relative h-64 overflow-hidden">
@@ -196,6 +210,7 @@
                 </div>
             </div>
 
+           
             <div id="tab-comida" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 menu-grid">
                 <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all">
                     <div class="relative h-56 overflow-hidden">
@@ -240,6 +255,7 @@
         </div>
     </section>
 
+   
     <section id="galeria" class="w-full py-20 bg-white">
         <div class="container mx-auto px-4 md:px-6">
             <h2 class="text-3xl font-bold font-display text-center mb-12 text-primary">Galería de Fotos</h2>
@@ -264,6 +280,7 @@
         </div>
     </section>
 
+   
     <section id="contacto" class="w-full py-20 bg-slate-900 text-white">
         <div class="container mx-auto px-4 md:px-6">
             <div class="grid gap-12 lg:grid-cols-2">
@@ -282,15 +299,18 @@
         </div>
     </section>
 
+   
     <footer class="bg-black text-white py-10 border-t border-slate-800 text-center text-sm text-slate-400">
         <p>© 2025 Propiedad de Cristo. Hecho con ❤️</p>
     </footer>
 
+   
     <div id="image-modal" class="fixed inset-0 z-[60] hidden bg-black/95 flex items-center justify-center p-4 backdrop-blur-sm" onclick="closeModal()">
         <img id="modal-img" src="" alt="Vista previa" class="max-w-full max-h-[85vh] rounded-lg shadow-2xl border-2 border-slate-800">
     </div>
 
-          <script src="script.js"></script>
+
+    <script src="script.js"></script>
     <script>lucide.createIcons();</script>
 </body>
 </html>
